@@ -56999,7 +56999,7 @@
         "...": "",
         "image": "",
         "size": "",
-        "Text\\\": \\\"...\\\"}}, or an image object. Got: {}": "{\"Text\": \"...\"}},或一个图像对象。实际收到:{}",
+        "Text\\\": \\\"...\\\"}}, or an image object. Got: {}": "",
         "Option::is_none": "",
         "lowercase": "",
         "snake_case": "",
