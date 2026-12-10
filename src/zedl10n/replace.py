@@ -160,6 +160,13 @@ def _filter_replacements(
         if _PUNCT_ONLY.match(original):
             log.debug("跳过纯标点: %r → %r (%s)", original, new_value, file_path)
             continue
+        # 含 Rust 转义花括号的 format 字符串：译文若改动 {{ }} 结构会直接编译失败
+        if "{{" in original or "}}" in original:
+            log.warning(
+                "跳过含转义花括号的 format 字符串: %r (%s)",
+                original, file_path,
+            )
+            continue
         # 纯小写标识符不应被替换（键名、枚举值等：backspace, delete, tab）
         if _ASCII_IDENTIFIER.match(original):
             log.debug("跳过标识符: %r → %r (%s)", original, new_value, file_path)
