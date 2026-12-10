@@ -5138,7 +5138,7 @@
         "Message not found": "未找到消息",
         "Total messages in thread: {}": "对话线程中的消息总数:{}",
         "Thread::send content: {:?}": "",
-        "Thread::send called with model: {}": "Thread::send 使用模型调用: {}",
+        "Thread::send called with model: {}": "Thread::send called with model: {}",
         "manual": "",
         "canceled": "",
         "Manual compaction failed: {:?}": "手动压缩失败:{:?}",
@@ -32866,7 +32866,7 @@
         "…": "",
         "": "",
         "Conflict with Accept Keybinding": "接受快捷键冲突",
-        "Your keymap currently overrides the default accept keybinding. To continue, assign one keybinding for the `editor::AcceptEditPrediction` action.": "你的键位映射当前覆盖了默认的接受快捷键。要继续,为 `editor::AcceptEditPrediction` 操作分配一个快捷键。",
+        "Your keymap currently overrides the default accept keybinding. To continue, assign one keybinding for the `editor::AcceptEditPrediction` action.": "你的键位映射当前覆盖了默认的接受快捷键。要继续，请为 `editor::AcceptEditPrediction` 操作分配一个快捷键。",
         "open-keymap": "",
         "Assign Keybinding": "分配快捷键",
         "see-docs": "",
@@ -35476,7 +35476,8 @@
         "ˇtest": "",
         "one\\ntwo": "",
         "/notes.txt": "",
-        "deleted": ""
+        "deleted": "",
+        "Editor::find_all_references should return a task": "Editor::find_all_references 应返回一个任务"
     },
     "zed/crates/editor/src/element/header.rs": {
         "buffer-header-hovered": "",
@@ -37113,7 +37114,8 @@
         "jsx_tag_auto_close": "",
         "/project": "",
         "enabled": "",
-        "disabled": ""
+        "disabled": "",
+        "C:\\\\project": ""
     },
     "zed/crates/editor/src/linked_editing_ranges.rs": {
         "<diˇv></div>": "",
@@ -62603,7 +62605,8 @@
         " ({url})": "",
         " world": "",
         "```\\nfirst\\nsecond\\nthird\\n```": "",
-        "third": ""
+        "third": "",
+        "first\\\\\\nsecond": ""
     },
     "zed/crates/markdown/src/mermaid.rs": {
         "{error}": "",
@@ -74053,7 +74056,12 @@
         "file": "",
         "enable": "",
         "link": "",
-        "parent": ""
+        "parent": "",
+        "worktree paths longer than `MAX_PATH` should keep their `\\\\\\\\?\\\\` form": "超过 `MAX_PATH` 的工作树路径应保持其 `\\\\\\\\?\\\\` 形式",
+        "PARENT\\\\project": "",
+        "\\\\localhost\\{}": "",
+        "{letter}:\\\\": "",
+        "{}\\\\{}": ""
     },
     "zed/crates/project/tests/integration/yarn.rs": {
         "/path/to/some/folder/__virtual__/a0b1c2d3/0/subpath/to/file.dat": "",
@@ -81927,7 +81935,7 @@
         "DO NOT USE!": "请勿使用!",
         "/anyOf": "",
         "anyOf should be present": "anyOf 应当存在",
-        "Deprecated, use workspace::CloseActiveItem": "已弃用, 请使用 workspace::CloseActiveItem"
+        "Deprecated, use workspace::CloseActiveItem": "已弃用,请使用 workspace::CloseActiveItem"
     },
     "zed/crates/settings_content/src/agent.rs": {
         "a percentage string like \"90%\" or an integer number of tokens": "类似 \"90%\" 的百分比字符串或表示 token 数量的整数",
@@ -104110,12 +104118,12 @@
         "editor::MoveDown": "",
         "ctrl-n should still move down, got {ctrl_n:?}": "ctrl-n 仍应向下移动,得到 {ctrl_n:?}",
         "workspace::NewFile": "",
-        "ctrl-n should not fall through to workspace::NewFile, got {ctrl_n:?}": "ctrl-n 不应落到 workspace::NewFile, 得到 {ctrl_n:?}",
+        "ctrl-n should not fall through to workspace::NewFile, got {ctrl_n:?}": "ctrl-n 不应落到 workspace::NewFile,得到 {ctrl_n:?}",
         "ctrl-p": "",
         "editor::MoveUp": "",
         "ctrl-p should still move up, got {ctrl_p:?}": "ctrl-p 仍应向上移动,得到 {ctrl_p:?}",
         "file_finder::Toggle": "",
-        "ctrl-p should not fall through to file_finder::Toggle, got {ctrl_p:?}": "ctrl-p 不应落到 file_finder::Toggle, 得到 {ctrl_p:?}",
+        "ctrl-p should not fall through to file_finder::Toggle, got {ctrl_p:?}": "ctrl-p 不应落到 file_finder::Toggle,得到 {ctrl_p:?}",
         "Workspace Editor showing_completions": "工作区编辑器 showing_completions",
         "editor::ContextMenuNext": "",
         "editor::ContextMenuPrevious": "",
@@ -107316,7 +107324,10 @@
         "-c": "",
         "adapter": "",
         "check": "",
-        "message": ""
+        "message": "",
+        "Content-Length: 16\\r\\n\\r\\n{\\\"success\\\":true}": "",
+        "echo $$ > \\\"$1\\\"; exec sleep 60": "",
+        "kill -0 \\\"$1\\\"": ""
     },
     "zed/crates/sandbox_linux/src/policy/negated_suffix_tests.rs": {
         "ITERATIONS": "",
