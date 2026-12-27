@@ -70018,10 +70018,10 @@
         "RPC request {} failed: {}": "RPC 请求 {} 失败: {}",
         "{}": "",
         " {}": "",
-        "already exists": "",
-        "while renaming": "",
-        "renaming \\\"/root/already exists.txt\\\" into \\\"/root/b.txt\\\"": "",
-        "path already exists: \\\"/root/b.txt\\\"": ""
+        "already exists": "已存在",
+        "while renaming": "重命名时",
+        "renaming \\\"/root/already exists.txt\\\" into \\\"/root/b.txt\\\"": "正在将 \\\"/root/already exists.txt\\\" 重命名为 \\\"/root/b.txt\\\"",
+        "path already exists: \\\"/root/b.txt\\\"": "路径已存在: \\\"/root/b.txt\\\""
     },
     "zed/crates/proto/src/proto.rs": {
         "OUT_DIR": "",
@@ -70640,7 +70640,7 @@
         "ZED_APP_VERSION": "",
         "invalid ZED_APP_VERSION": "无效的 ZED_APP_VERSION",
         "invalid version in Cargo.toml": "Cargo.toml 中的版本无效",
-        "Zed Dev": "",
+        "Zed Dev": "Zed 开发版",
         "Zed Nightly": "Zed 夜间版",
         "Zed Preview": "Zed 预览版",
         "Zed": "",
@@ -71822,10 +71822,10 @@
     "zed/crates/remote_server/build.rs": {
         "build scripts are exempt": "",
         "../zed/Cargo.toml": "",
-        "failed to parse zed Cargo.toml": "",
+        "failed to parse zed Cargo.toml": "无法解析 zed Cargo.toml",
         "package": "",
         "version": "",
-        "zed Cargo.toml must declare a package version string": "",
+        "zed Cargo.toml must declare a package version string": "zed Cargo.toml 必须声明包版本字符串",
         "cargo:rustc-env=ZED_PKG_VERSION={version}": "",
         "cargo:rustc-env=TARGET={}": "",
         "TARGET": "",
